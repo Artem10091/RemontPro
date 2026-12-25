@@ -421,5 +421,16 @@ footer {
   font-weight: 700;
   text-align: center;
 }
+/* Оформление кнопки сброса */
+
+.calculator-box button#reset {
+  margin-top: 10px;
+  background: #e9edf2;
+  color: #17263d;
+}
+
+.calculator-box button#reset:hover {
+  background: #dce2e9;
+}
 
 
