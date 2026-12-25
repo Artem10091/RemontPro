@@ -132,11 +132,45 @@
       </div>
     </section>
 
-    <section id="contacts" class="contacts">
-      <h2>Обсудим ваш ремонт?</h2>
-      <p>Свяжитесь с нами, чтобы обсудить будущий проект.</p>
-      <p>Оставьте заявку или добавьте сюда свои контактные данные.</p>
-    </section>
+
+<section id="contacts" class="contacts">
+  <h2>Обсудим ваш ремонт?</h2>
+
+  <p class="section-description">
+    Оставьте контактные данные, и мы свяжемся с вами для консультации и расчёта стоимости.
+  </p>
+
+  <form class="contact-form">
+    <label for="client-name">Ваше имя</label>
+    <input
+      type="text"
+      id="client-name"
+      name="name"
+      placeholder="Введите ваше имя"
+      required
+    >
+
+    <label for="client-phone">Номер телефона</label>
+    <input
+      type="tel"
+      id="client-phone"
+      name="phone"
+      placeholder="+375 (__) ___-__-__"
+      required
+    >
+
+    <button type="submit" class="button">
+      Оставить заявку
+    </button>
+  </form>
+
+  <div class="messenger-links">
+    <p>Связаться через мессенджер:</p>
+    <span>Telegram — ссылка настраивается при покупке</span>
+    <span>Viber — ссылка настраивается при покупке</span>
+  </div>
+</section>
+
 
   </main>
 
