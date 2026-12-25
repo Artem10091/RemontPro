@@ -143,3 +143,50 @@ footer {
     margin: 10px 0;
   }
 }
+/* Новое оформление главного экрана */
+main > section:first-child {
+  min-height: 520px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background:
+    linear-gradient(rgba(15, 27, 45, 0.78), rgba(15, 27, 45, 0.78)),
+    url("https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=2000&q=85");
+  background-size: cover;
+  background-position: center;
+  padding: 100px 20px;
+}
+
+main > section:first-child h1 {
+  font-size: clamp(32px, 5vw, 52px);
+  line-height: 1.2;
+  margin-bottom: 25px;
+}
+
+main > section:first-child a {
+  border: 2px solid #f0a83a;
+  transition: all 0.3s ease;
+}
+
+main > section:first-child a:hover {
+  background: #ffffff;
+  color: #17243a;
+  transform: translateY(-3px);
+}
+
+/* Улучшение карточек услуг */
+#services p {
+  border: 1px solid #e5e9ef;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+#services p:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Более аккуратные разделы */
+main > section:not(:first-child) {
+  border: 1px solid #edf0f4;
+}
