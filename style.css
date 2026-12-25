@@ -1,4 +1,5 @@
-/* Основные настройки */
+
+/* ОСНОВНЫЕ НАСТРОЙКИ */
 * {
   margin: 0;
   padding: 0;
@@ -16,7 +17,11 @@ body {
   line-height: 1.6;
 }
 
-/* Шапка сайта */
+a {
+  text-decoration: none;
+}
+
+/* ШАПКА */
 header {
   background: #17243a;
   color: white;
@@ -25,12 +30,13 @@ header {
   justify-content: space-between;
   align-items: center;
   flex-wrap: wrap;
-  gap: 15px;
+  gap: 20px;
 }
 
-header h2 {
-  font-size: 28px;
+.logo {
   color: #f0a83a;
+  font-size: 28px;
+  font-weight: bold;
 }
 
 nav {
@@ -41,7 +47,7 @@ nav {
 
 nav a {
   color: white;
-  text-decoration: none;
+  font-size: 15px;
   font-weight: bold;
   transition: color 0.3s;
 }
@@ -50,74 +56,181 @@ nav a:hover {
   color: #f0a83a;
 }
 
-/* Главный экран */
-main > section:first-child {
-  background: linear-gradient(135deg, #17243a, #344d70);
-  color: white;
+/* ГЛАВНЫЙ ЭКРАН */
+.hero {
+  min-height: 570px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   text-align: center;
-  padding: 110px 20px;
+  padding: 100px 20px;
+  color: white;
+  background:
+    linear-gradient(rgba(15, 27, 45, 0.78), rgba(15, 27, 45, 0.78)),
+    url("https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=2000&q=85");
+  background-size: cover;
+  background-position: center;
 }
 
-main > section:first-child h1 {
-  font-size: 42px;
-  max-width: 800px;
-  margin: 0 auto 20px;
+.hero-content {
+  max-width: 850px;
 }
 
-main > section:first-child p {
+.hero-label {
+  color: #f0a83a;
+  font-weight: bold;
+  letter-spacing: 3px;
+  margin-bottom: 20px;
+}
+
+.hero h1 {
+  font-size: clamp(34px, 5vw, 56px);
+  line-height: 1.2;
+  margin-bottom: 25px;
+}
+
+.hero-content > p:not(.hero-label) {
   font-size: 19px;
-  margin-bottom: 30px;
+  margin-bottom: 35px;
 }
 
-main > section:first-child a {
+.button {
   display: inline-block;
   background: #f0a83a;
   color: #17243a;
-  padding: 13px 28px;
+  padding: 15px 32px;
   border-radius: 6px;
-  text-decoration: none;
   font-weight: bold;
+  transition: all 0.3s ease;
 }
 
-/* Остальные разделы */
-main > section:not(:first-child) {
-  max-width: 1100px;
-  margin: 35px auto;
-  padding: 45px 30px;
+.button:hover {
   background: white;
-  border-radius: 12px;
-  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.06);
+  transform: translateY(-3px);
+}
+
+/* ОБЩИЕ РАЗДЕЛЫ */
+section:not(.hero) {
+  padding: 75px 8%;
 }
 
 section h2 {
   color: #17243a;
-  font-size: 30px;
+  font-size: 34px;
+  text-align: center;
   margin-bottom: 20px;
 }
 
-#services p {
-  display: inline-block;
-  background: #f0f3f7;
-  padding: 18px 25px;
-  margin: 8px;
-  border-radius: 8px;
-  font-weight: bold;
+.section-description {
+  text-align: center;
+  color: #697386;
+  margin-bottom: 35px;
 }
 
-/* Подвал */
+/* КАРТОЧКИ УСЛУГ */
+.services {
+  max-width: 1250px;
+  margin: auto;
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+  margin-top: 35px;
+}
+
+.service-card {
+  background: white;
+  padding: 32px;
+  border-radius: 12px;
+  border: 1px solid #e5e9ef;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.service-card h3 {
+  color: #17243a;
+  font-size: 22px;
+  margin-bottom: 12px;
+}
+
+.service-card p {
+  color: #697386;
+}
+
+/* О КОМПАНИИ */
+.about {
+  background: white;
+  text-align: center;
+}
+
+.about p {
+  max-width: 750px;
+  margin: auto;
+  color: #697386;
+  font-size: 18px;
+}
+
+/* ПРЕИМУЩЕСТВА */
+.advantages {
+  background: #eef1f5;
+}
+
+.advantages-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  max-width: 1100px;
+  margin: 40px auto 0;
+}
+
+.advantages-grid > div {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.advantages-grid h3 {
+  color: #17243a;
+  margin-bottom: 12px;
+}
+
+.advantages-grid p {
+  color: #697386;
+}
+
+/* КОНТАКТЫ */
+.contacts {
+  text-align: center;
+  background: white;
+}
+
+.contacts p {
+  color: #697386;
+  margin: 10px 0;
+}
+
+/* ПОДВАЛ */
 footer {
   background: #17243a;
   color: white;
   text-align: center;
   padding: 25px;
-  margin-top: 50px;
 }
 
-/* Адаптация для смартфонов */
-@media (max-width: 600px) {
+/* АДАПТАЦИЯ ДЛЯ ТЕЛЕФОНОВ */
+@media (max-width: 700px) {
   header {
     flex-direction: column;
     text-align: center;
+    padding: 20px;
   }
 
   nav {
@@ -125,68 +238,25 @@ footer {
     gap: 15px;
   }
 
-  main > section:first-child {
+  .hero {
+    min-height: 480px;
     padding: 75px 20px;
   }
 
-  main > section:first-child h1 {
-    font-size: 30px;
+  .hero h1 {
+    font-size: 34px;
   }
 
-  main > section:not(:first-child) {
-    margin: 20px 12px;
-    padding: 30px 20px;
+  section:not(.hero) {
+    padding: 55px 20px;
   }
 
-  #services p {
-    display: block;
-    margin: 10px 0;
+  section h2 {
+    font-size: 28px;
   }
-}
-/* Новое оформление главного экрана */
-main > section:first-child {
-  min-height: 520px;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  background:
-    linear-gradient(rgba(15, 27, 45, 0.78), rgba(15, 27, 45, 0.78)),
-    url("https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=2000&q=85");
-  background-size: cover;
-  background-position: center;
-  padding: 100px 20px;
-}
 
-main > section:first-child h1 {
-  font-size: clamp(32px, 5vw, 52px);
-  line-height: 1.2;
-  margin-bottom: 25px;
-}
-
-main > section:first-child a {
-  border: 2px solid #f0a83a;
-  transition: all 0.3s ease;
-}
-
-main > section:first-child a:hover {
-  background: #ffffff;
-  color: #17243a;
-  transform: translateY(-3px);
-}
-
-/* Улучшение карточек услуг */
-#services p {
-  border: 1px solid #e5e9ef;
-  transition: transform 0.3s, box-shadow 0.3s;
-}
-
-#services p:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
-}
-
-/* Более аккуратные разделы */
-main > section:not(:first-child) {
-  border: 1px solid #edf0f4;
+  .service-grid,
+  .advantages-grid {
+    grid-template-columns: 1fr;
+  }
 }
