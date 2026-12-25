@@ -1,7 +1,9 @@
+
 document.addEventListener("DOMContentLoaded", function () {
   const workCheckboxes = document.querySelectorAll(".work");
   const areaInput = document.getElementById("area");
   const calculateButton = document.getElementById("calculate");
+  const resetButton = document.getElementById("reset");
   const result = document.getElementById("result");
 
   calculateButton.addEventListener("click", function () {
@@ -31,4 +33,15 @@ document.addEventListener("DOMContentLoaded", function () {
       total.toLocaleString("ru-RU") +
       " BYN";
   });
+
+  if (resetButton) {
+    resetButton.addEventListener("click", function () {
+      workCheckboxes.forEach(function (checkbox) {
+        checkbox.checked = false;
+      });
+
+      areaInput.value = "";
+      result.textContent = "Здесь появится результат расчёта";
+    });
+  }
 });
