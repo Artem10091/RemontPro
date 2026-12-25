@@ -1,4 +1,3 @@
-
 document.addEventListener("DOMContentLoaded", function () {
   const workCheckboxes = document.querySelectorAll(".work");
   const areaInput = document.getElementById("area");
@@ -34,7 +33,7 @@ document.addEventListener("DOMContentLoaded", function () {
       " BYN";
   });
 
-  if (resetButton) {
+    if (resetButton) {
     resetButton.addEventListener("click", function () {
       workCheckboxes.forEach(function (checkbox) {
         checkbox.checked = false;
@@ -44,4 +43,4 @@ document.addEventListener("DOMContentLoaded", function () {
       result.textContent = "Здесь появится результат расчёта";
     });
   }
-});
+  });
