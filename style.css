@@ -433,4 +433,112 @@ footer {
   background: #dce2e9;
 }
 
+/* ФОРМА КОНТАКТОВ И МЕССЕНДЖЕРЫ */
+
+.contact-form {
+  max-width: 550px;
+  margin: 35px auto 0;
+  padding: 35px;
+  background: #f5f6f8;
+  border-radius: 18px;
+  border: 1px solid #e5e9ef;
+  box-shadow: 0 10px 35px rgba(15, 27, 45, 0.06);
+  text-align: left;
+}
+
+.contact-form label {
+  display: block;
+  margin-top: 20px;
+  margin-bottom: 8px;
+  color: #17243a;
+  font-weight: bold;
+}
+
+.contact-form label:first-of-type {
+  margin-top: 0;
+}
+
+.contact-form input {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 14px;
+  border: 1px solid #dce2e9;
+  border-radius: 10px;
+  font-size: 16px;
+  background: #ffffff;
+  color: #252525;
+  transition: border-color 0.2s ease;
+}
+
+.contact-form input:focus {
+  outline: none;
+  border-color: #f0a83a;
+}
+
+.contact-form button {
+  display: block;
+  width: 100%;
+  margin-top: 25px;
+  padding: 15px;
+  border: none;
+  border-radius: 10px;
+  background: #f0a83a;
+  color: #17243a;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.contact-form button:hover {
+  background: #e29a28;
+  transform: translateY(-2px);
+}
+
+.messenger-links {
+  max-width: 550px;
+  margin: 25px auto 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.messenger-links span {
+  display: inline-block;
+  padding: 10px 22px;
+  background: #f5f6f8;
+  color: #17243a;
+  border: 1px solid #dce2e9;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.messenger-links span:hover {
+  background: #17243a;
+  color: #ffffff;
+  border-color: #17243a;
+}
+
+@media (max-width: 600px) {
+  .contact-form {
+    padding: 22px;
+  }
+
+  .messenger-links {
+    flex-direction: column;
+  }
+
+  .messenger-links span {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+
 
