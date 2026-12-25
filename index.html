@@ -61,6 +61,32 @@
       </div>
     </section>
 
+        <section id="calculator" class="calculator">
+      <h2>Калькулятор стоимости ремонта</h2>
+      <p class="section-description">
+        Рассчитайте предварительную стоимость отделочных работ.
+      </p>
+
+      <div class="calculator-box">
+        <label for="work">Выберите вид работы</label>
+        <select id="work">
+          <option value="12">Шпаклёвка — 12 BYN/м²</option>
+          <option value="8">Покраска — 8 BYN/м²</option>
+          <option value="15">Штукатурка — 15 BYN/м²</option>
+        </select>
+
+        <label for="area">Площадь, м²</label>
+        <input type="number" id="area" min="1" max="100000" placeholder="Например, 50">
+
+        <button type="button" id="calculate">
+          Рассчитать стоимость
+        </button>
+
+        <p id="result" aria-live="polite">
+          Здесь появится результат расчёта
+        </p>
+      </div>
+    </section>
     <section id="about" class="about">
       <h2>О компании RemontPro</h2>
       <p>
