@@ -1,45 +1,101 @@
+
 <!DOCTYPE html>
 <html lang="ru">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="RemontPro — качественный ремонт квартир: шпаклёвка, покраска и штукатурка.">
   <title>RemontPro — Ремонт квартир</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
   <header>
-    <h2>RemontPro</h2>
+    <a class="logo" href="#">RemontPro</a>
+
     <nav>
       <a href="#services">Услуги</a>
       <a href="#about">О нас</a>
+      <a href="#advantages">Преимущества</a>
       <a href="#contacts">Контакты</a>
     </nav>
   </header>
 
   <main>
-    <section>
-      <h1>Создаём пространство, в котором хочется жить</h1>
-      <p>Качественный ремонт квартир: шпаклёвка, покраска и штукатурка.</p>
-      <a href="#services">Наши услуги</a>
+
+    <section class="hero">
+      <div class="hero-content">
+        <p class="hero-label">РЕМОНТ КВАРТИР ПОД КЛЮЧ</p>
+        <h1>Создаём пространство, в котором хочется жить</h1>
+        <p>Качественная отделка квартир с вниманием к каждой детали.</p>
+        <a class="button" href="#contacts">Обсудить ремонт</a>
+      </div>
     </section>
 
-    <section id="services">
+    <section id="services" class="services">
       <h2>Наши услуги</h2>
-      <p>Шпаклёвка</p>
-      <p>Покраска</p>
-      <p>Штукатурка</p>
+      <p class="section-description">
+        Выполняем основные виды отделочных работ.
+      </p>
+
+      <div class="service-grid">
+        <article class="service-card">
+          <h3>Шпаклёвка</h3>
+          <p>Подготовка стен и потолков к качественной отделке.</p>
+        </article>
+
+        <article class="service-card">
+          <h3>Покраска</h3>
+          <p>Аккуратная покраска стен и потолков.</p>
+        </article>
+
+        <article class="service-card">
+          <h3>Штукатурка</h3>
+          <p>Выравнивание поверхностей и подготовка оснований.</p>
+        </article>
+
+        <article class="service-card">
+          <h3>Комплексный ремонт</h3>
+          <p>Комплекс отделочных работ для вашей квартиры.</p>
+        </article>
+      </div>
     </section>
 
-    <section id="about">
-      <h2>О нас</h2>
-      <p>Внимание к деталям и качественное выполнение работ.</p>
+    <section id="about" class="about">
+      <h2>О компании RemontPro</h2>
+      <p>
+        Мы стремимся выполнять ремонт качественно, аккуратно
+        и с уважением к пожеланиям каждого заказчика.
+      </p>
     </section>
 
-    <section id="contacts">
-      <h2>Контакты</h2>
-      <p>Свяжитесь с нами для обсуждения ремонта.</p>
+    <section id="advantages" class="advantages">
+      <h2>Почему выбирают нас</h2>
+
+      <div class="advantages-grid">
+        <div>
+          <h3>Качество</h3>
+          <p>Внимание к деталям на каждом этапе работы.</p>
+        </div>
+
+        <div>
+          <h3>Аккуратность</h3>
+          <p>Бережное отношение к помещению и материалам.</p>
+        </div>
+
+        <div>
+          <h3>Ответственность</h3>
+          <p>Серьёзный подход к поставленным задачам.</p>
+        </div>
+      </div>
     </section>
+
+    <section id="contacts" class="contacts">
+      <h2>Обсудим ваш ремонт?</h2>
+      <p>Свяжитесь с нами, чтобы обсудить будущий проект.</p>
+      <p>Оставьте заявку или добавьте сюда свои контактные данные.</p>
+    </section>
+
   </main>
 
   <footer>
