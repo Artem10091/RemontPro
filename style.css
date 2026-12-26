@@ -1,4 +1,4 @@
-
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap');
 /* ==================================
    REMONTPRO — ОСНОВНЫЕ НАСТРОЙКИ
 ================================== */
@@ -28,7 +28,7 @@ html {
 }
 
 body {
-  font-family: Arial, sans-serif;
+  font-family: "Manrope", sans-serif;
   color: var(--text);
   background: var(--white);
   line-height: 1.65;
@@ -1401,6 +1401,28 @@ html {
   .hero-actions .button {
     transition: none;
   }
+}
+/* ЕДИНАЯ ТИПОГРАФИКА REMONTPRO */
+
+h1,
+h2,
+h3,
+.logo,
+.button,
+.header-cta {
+  font-family: "Manrope", sans-serif;
+  letter-spacing: -0.4px;
+}
+
+h1,
+h2,
+h3 {
+  font-weight: 800;
+}
+
+button,
+input {
+  font-family: inherit;
 }
 
 
