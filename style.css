@@ -822,3 +822,61 @@ h2 {
     font-size: 12px;
   }
 }
+
+/* КНОПКИ МЕССЕНДЖЕРОВ */
+.messengers-block {
+  margin-top: 28px;
+  text-align: center;
+}
+
+.messengers-title {
+  margin-bottom: 14px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #263246;
+}
+
+.messengers-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.messenger-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 140px;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  color: #263246;
+  transition: all 0.2s ease;
+}
+
+.messenger-btn--tg:hover {
+  border-color: #229ed9;
+  color: #229ed9;
+  background: #f0f9ff;
+}
+
+.messenger-btn--viber:hover {
+  border-color: #7360f2;
+  color: #7360f2;
+  background: #f5f3ff;
+}
+
+@media (max-width: 480px) {
+  .messengers-buttons {
+    flex-direction: column;
+    align-items: stretch;
+    max-width: 320px;
+    margin: 0 auto;
+  }
+}
+
